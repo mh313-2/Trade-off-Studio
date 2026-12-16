@@ -1,0 +1,10 @@
+{
+  "name": "trade-off-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first decision workspace",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 launch.py"
+  }
+}
